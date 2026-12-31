@@ -5,7 +5,7 @@
 const $ = (id) => document.getElementById(id);
 const screen = $('screen'), box = $('field'), pen = screen.getContext('2d', { alpha: false });
 /** The relay for Yahoo's prices, which a page can't ask for itself. `phone/build.sh` fills it in. */
-const RELAY = 'https://bloodcharts-relay.akhdev.workers.dev';
+const RELAY = 'https://bloodcharts-relay.emreyilmaz.workers.dev';
 const MINUTE = 60e3, DAY = 864e5, KEPT = 40;
 const utf8 = new TextEncoder(), text8 = new TextDecoder();
 
