@@ -1,6 +1,6 @@
 // Keeps the page itself on the phone, so it opens at once. Prices are never kept here.
 // `phone/build.sh` fills in the version, which changes whenever a file does.
-const VERSION = 'charts-17d65ee2e4be';
+const VERSION = 'charts-edcfb03447d1';
 const FILES = ['./', 'page.css', 'page.js', 'chart.wasm', 'manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
